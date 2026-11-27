@@ -1,6 +1,6 @@
 # Welcome to LambdaGuide 🌈
 
-🚧We are currently under construction! Please come back when the tow trucks have left!🚧 👷👷
+🚧We are currently under construction! Please come back when the workers have left!🚧 👷👷
 
 Step-by-step tutorials for acquiring and processing hyperspectral CLEM (λ-scan) data:
 
