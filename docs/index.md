@@ -6,6 +6,8 @@ nav_order: 1
 
 # **Welcome to LambdaGuide 🌈**
 
+🚧We are currently under construction! Please come back when the workers have left!🚧 👷👷
+
 This website serves as a resource and tutorial for the acquisition and analysis of hyperspectral correlative light and electron microscopy (hsCLEM) data. 
 We offer an overview of various acquisition methods and considerations, sample data, tutorials for analysis, and reference spectra for clade identification.
 
